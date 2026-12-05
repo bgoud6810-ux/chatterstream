@@ -1,0 +1,33 @@
+# Build output
+out/
+test-out/
+*.class
+*.jar
+
+# Runtime data (created automatically, never commit real user data)
+data/*.tsv
+data/*.tmp-*
+data/*.log
+data/media/
+data/seed.version
+
+# Bundled source assets must stay tracked
+!assets/login-bg.png
+
+# Verification and local artefacts
+verify-*.html
+temp-verify.html
+csrf-verify.html
+verify-cookies*.txt
+test-results.txt
+*.log
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.iml
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
